@@ -1,0 +1,1214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="ChocoLush - Indulge in premium artisanal chocolates, desserts, and hot chocolate. Hand-crafted with sustainable ingredients for the perfect chocolate experience.">
+    <meta name="keywords"
+        content="chocolate, artisanal chocolate, desserts, hot chocolate, gourmet chocolate, sustainable cocoa, chocolate gifts">
+    <meta name="author" content="ChocoLush">
+    <meta name="robots" content="index, follow">
+
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://chocolush.com/">
+    <meta property="og:title" content="ChocoLush - Premium Artisanal Chocolates">
+    <meta property="og:description"
+        content="Indulge in premium artisanal chocolates, desserts, and hot chocolate. Hand-crafted with sustainable ingredients.">
+    <meta property="og:image" content="https://chocolush.com/assets/images/og-image.jpg">
+
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://chocolush.com/">
+    <meta property="twitter:title" content="ChocoLush - Premium Artisanal Chocolates">
+    <meta property="twitter:description"
+        content="Indulge in premium artisanal chocolates, desserts, and hot chocolate.">
+    <meta property="twitter:image" content="https://chocolush.com/assets/images/og-image.jpg">
+
+    <title>ChocoLush - Premium Artisanal Chocolates & Desserts</title>
+
+    <link rel="icon" href="./images/icons8-chocolate-bar-50-removebg-preview.png" type="image/x-icon">
+    <link rel="icon" href="./images/icons8-chocolate-bar-50-removebg-preview.png" type="image/x-icon">
+    <link rel="apple-touch-icon" href="./images/apple-touch-icon.png">
+    <link rel="apple-touch-icon" sizes="57x57" href="./images/apple-touch-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="./images/apple-touch-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="./images/apple-touch-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="./images/apple-touch-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="./images/apple-touch-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="./images/apple-touch-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="./images/apple-touch-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="./images/apple-touch-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="./images/apple-touch-icon-180x180.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #5D4037;
+            --secondary-color: #8D6E63;
+            --accent-color: #D7CCC8;
+            --highlight-color: #FF5722;
+            --text-dark: #3E2723;
+            --text-light: #FFFFFF;
+            --background-light: #FFF8E1;
+            --section-padding: 5rem 1rem;
+            --container-max-width: 1200px;
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--background-light);
+            overflow-x: hidden;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            font-family: 'Playfair Display', serif;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+
+        h1 {
+            font-size: 3rem;
+            font-weight: 700;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 2.5rem;
+            position: relative;
+            padding-bottom: 1rem;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--highlight-color);
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        a {
+            text-decoration: none;
+            color: var(--primary-color);
+            transition: var(--transition);
+        }
+
+        a:hover {
+            color: var(--highlight-color);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .container {
+            width: 100%;
+            max-width: var(--container-max-width);
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            background-color: var(--highlight-color);
+            color: var(--text-light);
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 500;
+            transition: var(--transition);
+            text-align: center;
+        }
+
+        .btn:hover {
+            background-color: var(--primary-color);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 5%;
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--text-light);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li {
+            margin-left: 1.5rem;
+        }
+
+        .nav-links a {
+            color: var(--text-light);
+            font-weight: 500;
+            position: relative;
+            padding: 0.5rem 0;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--highlight-color);
+            transition: var(--transition);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .hamburger {
+            display: none;
+            cursor: pointer;
+        }
+
+        .hamburger span {
+            display: block;
+            width: 25px;
+            height: 3px;
+            background-color: var(--text-light);
+            margin: 5px 0;
+            transition: var(--transition);
+        }
+
+
+        .hero {
+            position: relative;
+            height: 90vh;
+            overflow: hidden;
+            margin-top: 60px;
+        }
+
+        .hero img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -1;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: -1;
+        }
+
+        .hero-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            color: var(--text-light);
+            padding: 0 1rem;
+            width: 100%;
+        }
+
+        .hero-text h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            color: var(--text-light);
+            animation: fadeInDown 1s ease;
+        }
+
+        .hero-text p {
+            font-size: 1.5rem;
+            margin-bottom: 2rem;
+            animation: fadeInUp 1s ease;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 1rem 2rem;
+            background-color: var(--highlight-color);
+            color: var(--text-light);
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: var(--transition);
+            animation: fadeIn 1.5s ease;
+        }
+
+        .cta-button:hover {
+            background-color: var(--primary-color);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+        }
+
+
+        .features {
+            padding: var(--section-padding);
+            background-color: var(--text-light);
+        }
+
+        .features-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .feature-box {
+            background-color: var(--background-light);
+            padding: 2rem;
+            border-radius: 8px;
+            text-align: center;
+            transition: var(--transition);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .feature-box:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .emoji {
+            font-size: 3rem;
+            color: var(--highlight-color);
+            margin-bottom: 1rem;
+        }
+
+        .featurebx-heading h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature-box p {
+            margin-bottom: 1.5rem;
+            color: var(--text-dark);
+        }
+
+        .feature-box a {
+            font-weight: 600;
+            color: var(--highlight-color);
+        }
+
+
+        #about {
+            padding: var(--section-padding);
+            background-color: var(--text-light);
+        }
+
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .about-content strong {
+            color: var(--primary-color);
+        }
+
+        .about-content em {
+            color: var(--highlight-color);
+            font-style: italic;
+        }
+
+
+        #products {
+            padding: var(--section-padding);
+            background-color: var(--background-light);
+        }
+
+        .product-slider {
+            position: relative;
+            overflow: hidden;
+        }
+
+        .products {
+            display: flex;
+            transition: transform 0.5s ease;
+        }
+
+        .product-card {
+            flex: 0 0 300px;
+            margin-right: 1.5rem;
+            background-color: var(--text-light);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: var(--transition);
+        }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .product-card img {
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .product-card h3 {
+            padding: 1rem 1rem 0.5rem;
+            font-size: 1.2rem;
+        }
+
+        .product-card p {
+            padding: 0 1rem 1rem;
+            font-weight: 600;
+            color: var(--highlight-color);
+        }
+
+        .slider-controls {
+            display: flex;
+            justify-content: center;
+            margin-top: 1.5rem;
+        }
+
+        .slider-btn {
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            margin: 0 0.5rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .slider-btn:hover {
+            background-color: var(--highlight-color);
+        }
+
+
+        .reviews {
+            padding: var(--section-padding);
+            background-color: var(--text-light);
+        }
+
+        .review-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .review-card {
+            background-color: var(--background-light);
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            transition: var(--transition);
+        }
+
+        .review-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+        }
+
+        .review-text {
+            font-style: italic;
+            margin-bottom: 1.5rem;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .review-text::before {
+            content: '"';
+            position: absolute;
+            left: 0;
+            top: 0;
+            font-size: 3rem;
+            color: var(--highlight-color);
+            opacity: 0.5;
+            line-height: 1;
+        }
+
+        .review-author {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        .review-author img {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            margin-right: 1rem;
+            object-fit: cover;
+        }
+
+        .review-author span {
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+
+        #contact {
+            padding: var(--section-padding);
+            background-color: var(--background-light);
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin: 0 1.5rem 1rem;
+        }
+
+        .contact-item i {
+            font-size: 1.5rem;
+            color: var(--highlight-color);
+            margin-right: 0.5rem;
+        }
+
+        .map-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .map {
+            background-color: var(--text-light);
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .map h4 {
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+        }
+
+        .map iframe {
+            width: 100%;
+            height: 300px;
+            border-radius: 4px;
+        }
+
+
+        #newsletter {
+            padding: var(--section-padding);
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            text-align: center;
+        }
+
+        #newsletter h2 {
+            color: var(--text-light);
+        }
+
+        #newsletter form {
+            max-width: 500px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+        }
+
+        #newsletter input {
+            flex: 1;
+            min-width: 250px;
+            padding: 0.75rem 1rem;
+            border: none;
+            border-radius: 4px;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        #newsletter button {
+            padding: 0.75rem 1.5rem;
+            background-color: var(--highlight-color);
+            color: var(--text-light);
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        #newsletter button:hover {
+            background-color: var(--secondary-color);
+        }
+
+
+        .footer {
+            background-color: var(--text-dark);
+            color: var(--text-light);
+            padding: 3rem 0 1rem;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .footer-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin-bottom: 2rem;
+        }
+
+        .footer-links a {
+            color: var(--text-light);
+            margin: 0 1rem 1rem;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--highlight-color);
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 2rem;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            border-radius: 50%;
+            margin: 0 0.5rem;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background-color: var(--highlight-color);
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            width: 100%;
+        }
+
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+
+        @media (max-width: 768px) {
+            .hamburger {
+                display: block;
+            }
+
+            .nav-links {
+                position: fixed;
+                top: 60px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 60px);
+                background-color: var(--primary-color);
+                flex-direction: column;
+                align-items: center;
+                justify-content: flex-start;
+                padding-top: 2rem;
+                transition: var(--transition);
+            }
+
+            .nav-links.active {
+                left: 0;
+            }
+
+            .nav-links li {
+                margin: 1rem 0;
+            }
+
+            .hero-text h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero-text p {
+                font-size: 1.2rem;
+            }
+
+            .features-container,
+            .review-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .product-card {
+                flex: 0 0 250px;
+            }
+
+            .contact-info {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .contact-item {
+                margin: 0.5rem 0;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-text h1 {
+                font-size: 2rem;
+            }
+
+            .hero-text p {
+                font-size: 1rem;
+            }
+
+            h2 {
+                font-size: 2rem;
+            }
+
+            .map iframe {
+                height: 200px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FoodEstablishment",
+        "name": "ChocoLush",
+        "image": "./images/hero img.jpg",
+        "description": "Premium artisanal chocolates, desserts, and hot chocolate. Hand-crafted with sustainable ingredients.",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "123 Chocolate Lane",
+            "addressLocality": "Cocoa City",
+            "addressRegion": "CC",
+            "postalCode": "12345",
+            "addressCountry": "US"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 40.712776,
+            "longitude": -74.005974
+        },
+        "url": "https://chocolush.com",
+        "telephone": "+1234567890",
+        "servesCuisine": "Chocolate",
+        "priceRange": "$$",
+        "openingHours": "Mo-Sa 10:00-20:00",
+        "sameAs": [
+            "https://www.facebook.com/chocolush",
+            "https://www.instagram.com/chocolush",
+            "https://www.twitter.com/chocolush"
+        ]
+    }
+    </script>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">ChocoLush</div>
+        <ul class="nav-links">
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About</a></li>
+            <li><a href="./product.html">Products</a></li>
+            <li><a href="./contact.html">Contact</a></li>
+            <li><a href="./newsletter.html">Newsletter</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section id="home" class="hero">
+        <img src="./images/hero img.jpg"
+            alt="ChocoLush Premium Artisanal Chocolate Banner - Handcrafted Chocolate Collection">
+        <div class="hero-text">
+            <h1>ChocoLush</h1>
+            <p>Where Fun Meets Flavor!</p>
+            <a href="./product.html" class="cta-button">Explore Our Chocolate Collection</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2>Our Premium Chocolate Delights</h2>
+            <div class="features-container">
+                <div class="feature-box">
+                    <div class="emoji">
+                        <i class="fa-solid fa-mug-hot"></i>
+                    </div>
+                    <div class="featurebx-heading">
+                        <h3>Artisanal Hot Chocolate</h3>
+                    </div>
+                    <p>Experience the rich, warmth of real melted hot chocolate blended to perfection with sustainably
+                        sourced cocoa.</p>
+                    <a href="./product.html" title="ChocoLush Artisanal Hot Chocolate Collection">Discover Hot
+                        Chocolate →</a>
+                </div>
+
+                <div class="feature-box">
+                    <div class="emoji">
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <div class="featurebx-heading">
+                        <h3>Gourmet Chocolate Desserts</h3>
+                    </div>
+                    <p>Dive into our heavenly desserts crafted with layers of rich chocolate, delicate textures, and
+                        bold flavors.</p>
+                    <a href="./product.html" title="ChocoLush Gourmet Chocolate Desserts">Explore Desserts →</a>
+                </div>
+
+                <div class="feature-box">
+                    <div class="emoji">
+                        <i class="fa-solid fa-plate-wheat"></i>
+                    </div>
+                    <div class="featurebx-heading">
+                        <h3>Limited Edition Specials</h3>
+                    </div>
+                    <p>Crafted in small batches with passion, our specials bring you once-in-a-lifetime flavors with
+                        premium ingredients.</p>
+                    <a href="./product.html" title="ChocoLush Limited Edition Chocolate Specials">View Specials →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="section">
+        <div class="container">
+            <h2>Best Selling Artisanal Chocolates</h2>
+            <div class="product-slider">
+                <div class="products">
+                    <a href="./rouge-raspberry.html" class="product-card"
+                        title="ChocoLush Rouge Raspberry Dark Chocolate">
+                        <img src="./images/rouge rasberry.jpg" style="width: 300px;"
+                            alt="ChocoLush Rouge Raspberry Chocolate - Handcrafted Dark Chocolate with Raspberry Filling"
+                            title="Rouge Raspberry Chocolate — Premium Handcrafted Dark Chocolate by ChocoLush"
+                            loading="lazy">
+                        <h3>Rouge Raspberry Chocolate</h3>
+                        <p>$23.49</p>
+                    </a>
+                    <a href="./dubai-viral.html" class="product-card" title="ChocoLush Dubai Viral Chocolate">
+                        <img src="./images/dubai viral.jpg" style="width: 300px;"
+                            alt="ChocoLush Dubai Viral Chocolate - Luxurious Creamy Handcrafted Chocolate"
+                            title="Dubai Viral Chocolate — Luxurious Handcrafted Treat by ChocoLush" loading="lazy">
+                        <h3>Viral Dubai Chocolate</h3>
+                        <p>$19.99</p>
+                    </a>
+                    <a href="./almond-white-crunch.html" class="product-card"
+                        title="ChocoLush Almond White Crunch Bliss">
+                        <img src="./images/almond white crunch bliss.jpg" style="width: 300px;"
+                            alt="ChocoLush Almond White Crunch Bliss - Creamy White Chocolate with Almond"
+                            title="Almond White Crunch Bliss — Creamy White Chocolate with Almond by ChocoLush"
+                            loading="lazy">
+                        <h3>Almond White Crunch Bliss</h3>
+                        <p>$18.49</p>
+                    </a>
+                    <a href="./dark-chocolate-truffles.html" class="product-card"
+                        title="ChocoLush Dark Chocolate Truffles">
+                        <img src="./images/dark chocolate truffle.jpg" style="width: 300px;"
+                            alt="ChocoLush Dark Chocolate Truffles - Rich Handcrafted Truffles with Premium Dark Cocoa"
+                            title="Dark Chocolate Truffles — Premium Handcrafted Cocoa Bliss by ChocoLush"
+                            loading="lazy">
+                        <h3>Dark Chocolate Truffles</h3>
+                        <p>$21.99</p>
+                    </a>
+                    <a href="./red-velvet-truffle-pops.html" class="product-card"
+                        title="ChocoLush Red Velvet Truffle Pops">
+                        <img src="./images/red velvet truffle pops.jpg" style="width: 300px;"
+                            alt="ChocoLush Red Velvet Truffle Pops - Luxurious Handcrafted Red Velvet Chocolate"
+                            title="Red Velvet Truffle Pops — Luxurious Handcrafted Chocolate Delight by ChocoLush"
+                            loading="lazy">
+                        <h3>Red Velvet Truffle Pops</h3>
+                        <p>$22.99</p>
+                    </a>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="slider-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews">
+        <div class="container">
+            <h2>What Our Customers Say</h2>
+            <div class="review-grid">
+                <div class="review-card">
+                    <p class="review-text">The Summer Berry Collection is pure bliss! The balance between the tart
+                        berries and smooth chocolate is perfection.</p>
+                    <div class="review-author">
+                        <img src="./images/Amelia.jpg" alt="Amelia R. Customer Photo">
+                        <span>— Amelia R.</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <p class="review-text">ChocoLush is my guilty pleasure! The newsletter keeps me updated on all the
+                        delicious new launches.</p>
+                    <div class="review-author">
+                        <img src="./images/Daniel.jpg" alt="Daniel K. Customer Photo">
+                        <span>— Daniel K.</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <p class="review-text">Every piece feels handcrafted with love. Highly recommend their dark
+                        chocolate truffles!</p>
+                    <div class="review-author">
+                        <img src="./images/Priya.jpg" alt="Priya S. Customer Photo">
+                        <span>— Priya S.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2>Premium Artisanal Chocolates</h2>
+            <div class="about-content">
+                <p>
+                    At <strong>ChocoLush</strong> we believe that chocolate is not merely a confection, but
+                    an experience of emotions, craftsmanship, and indulgence. Born from a passion for artisanal creation
+                    and a love for the world’s finest ingredients, we craft <strong>premium artisanal
+                        chocolates</strong> that elevate every moment — from
+                    the first glance to the final bite.
+
+                    Each piece is a celebration of dedication and creativity. Our chocolatiers handcraft every truffle,
+                    bar, and bite-sized delight in small batches to preserve flavor integrity and texture perfection. We
+                    select <strong>sustainably sourced cocoa beans</strong> from ethical farms, ensuring an unbroken
+                    chain
+                    of quality from bean to bar. The result is chocolate that not only tastes extraordinary but also
+                    feels good to enjoy.
+
+                    From silky milk chocolate infused with creamy notes to bold dark varieties blended with exotic
+                    ingredients like pistachio, caramel, or sea salt — each creation captures the essence of true
+                    luxury. We use only <strong>natural ingredients</strong>, avoiding artificial flavors and
+                    preservatives, so every
+                    indulgence remains pure and authentic.
+
+                    At ChocoLush, gifting or savoring chocolate becomes a ritual of joy, elegance, and warmth. Whether
+                    you're sharing a thoughtful present, marking a celebration, or simply treating yourself, our
+                    collections are designed to inspire delight and connection.
+                    <br /><br />
+                    Discover the lush side of life. Discover <em><a href="./product.html"
+                            title="ChocoLush Premium Chocolate Collection">ChocoLush Artisanal Chocolates</a></em>.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <a href="mailto:info@chocolush.com">info@chocolush.com</a>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <a href="tel:+1234567890">+123 456 7890</a>
+                </div>
+            </div>
+
+            <div class="map-container">
+                <div class="map">
+                    <h4>Main Store</h4>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3908.334475516189!2d75.59122857486967!3d11.599485888603763!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba68500370762d1%3A0x454f6539e4494f60!2sChoco%20Lush!5e0!3m2!1sen!2s!4v1753085221429!5m2!1sen!2s"
+                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+
+                <div class="map">
+                    <h4>Branch Store</h4>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2373.612132884472!2d-2.252757823371375!3d53.49325977233227!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487bb100230399e3%3A0x129a77ed95a7714c!2sChoco%20Lush!5e0!3m2!1sen!2s!4v1753085327339!5m2!1sen!2s"
+                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section id="newsletter" class="section">
+        <div class="container">
+            <h2>Subscribe to Our Newsletter</h2>
+            <p>Stay updated with our latest products, special offers, and chocolate news!</p>
+            <form id="newsletter-form">
+                <input type="email" placeholder="Enter your email" required id="email-input" />
+                <button type="submit">Subscribe</button>
+            </form>
+            <div id="newsletter-message" style="margin-top: 1rem;"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                </div>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Cookies</a>
+                    <a href="#">Terms & Conditions</a>
+                    <a href="#">FAQ</a>
+                </div>
+                <div class="copyright">
+                    <p>&copy; 2025 ChocoLush. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+
+        const hamburger = document.querySelector('.hamburger');
+        const navLinks = document.querySelector('.nav-links');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+
+
+            const spans = hamburger.querySelectorAll('span');
+            spans[0].classList.toggle('rotate-top');
+            spans[1].classList.toggle('hide-middle');
+            spans[2].classList.toggle('rotate-bottom');
+        });
+
+
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+
+
+                const spans = hamburger.querySelectorAll('span');
+                spans[0].classList.remove('rotate-top');
+                spans[1].classList.remove('hide-middle');
+                spans[2].classList.remove('rotate-bottom');
+            });
+        });
+
+
+        const productsContainer = document.querySelector('.products');
+        const prevBtn = document.querySelector('.prev-btn');
+        const nextBtn = document.querySelector('.next-btn');
+        let slidePosition = 0;
+        const cardWidth = 316;
+
+        nextBtn.addEventListener('click', () => {
+            const maxSlides = -(productsContainer.children.length - 3) * cardWidth;
+            if (slidePosition > maxSlides) {
+                slidePosition -= cardWidth;
+                productsContainer.style.transform = `translateX(${slidePosition}px)`;
+            }
+        });
+
+        prevBtn.addEventListener('click', () => {
+            if (slidePosition < 0) {
+                slidePosition += cardWidth;
+                productsContainer.style.transform = `translateX(${slidePosition}px)`;
+            }
+        });
+
+
+        const newsletterForm = document.getElementById('newsletter-form');
+        const emailInput = document.getElementById('email-input');
+        const newsletterMessage = document.getElementById('newsletter-message');
+
+        newsletterForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+
+            const email = emailInput.value;
+
+
+            if (!validateEmail(email)) {
+                newsletterMessage.textContent = 'Please enter a valid email address.';
+                newsletterMessage.style.color = '#ff5722';
+                return;
+            }
+
+
+            newsletterMessage.textContent = 'Thank you for subscribing!';
+            newsletterMessage.style.color = '#ffffff';
+            emailInput.value = '';
+
+
+            setTimeout(() => {
+                newsletterMessage.textContent = '';
+            }, 3000);
+        });
+
+        function validateEmail(email) {
+            const re = /^(([^<>()\[\]\\.,;:\s@"]+(\.[^<>()\[\]\\.,;:\s@"]+)*)|(".+"))@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}])|(([a-zA-Z\-0-9]+\.)+[a-zA-Z]{2,}))$/;
+            return re.test(String(email).toLowerCase());
+        }
+
+
+        const style = document.createElement('style');
+        style.textContent = `
+            .rotate-top {
+                transform: rotate(45deg) translate(5px, 5px);
+            }
+            .hide-middle {
+                opacity: 0;
+            }
+            .rotate-bottom {
+                transform: rotate(-45deg) translate(7px, -6px);
+            }
+        `;
+        document.head.appendChild(style);
+
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    window.scrollTo({
+                        top: target.offsetTop - 60,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+
+
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(20px)';
+            section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(section);
+        });
+    </script>
+</body>
+
+</html>
